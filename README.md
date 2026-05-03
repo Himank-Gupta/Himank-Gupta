@@ -1,5 +1,34 @@
-## Hi there 👋
+## Hi there 👋, I'm Himank
 
+🧑‍🎓CSE (Data Science) Student |💻 Programmer |🫟 Artist |😁Remember to be consistent
+
+🔭 I’m currently working with:
+
+• Python
+• C++
+• C
+
+🌱 My focus right now:
+
+• Building projects from scratch.
+• Coding professionally.
+• Building projects.
+
+👯 My current toolkit:
+
+• VS Code
+• Git / Github
+
+💬 Currnt goals:
+
+• Make interesting projects.
+• Contribute in open source.
+• Become a professional programmer.
+
+I prefer to make interesting, useful and hard projects while 
+deep diving into the topic for research and learning new things.
+
+😄Motto - "Give your all for what you do!"
 <!--
 **Himank-Gupta/Himank-Gupta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
