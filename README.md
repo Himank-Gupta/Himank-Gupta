@@ -4,8 +4,8 @@
 
 🔭 I’m currently working with:
 
-• Python
-• C++
+• Python 
+• C++ 
 • C
 
 🌱 My focus right now:
@@ -19,7 +19,7 @@
 • VS Code
 • Git / Github
 
-💬 Currnt goals:
+💬 Current goals:
 
 • Make interesting projects.
 • Contribute in open source.
